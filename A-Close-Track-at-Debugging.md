@@ -38,17 +38,32 @@ Set a breakpoint here.
 
 It sets values of graph2CodeMap and partialGraph. 
 
-_Problem: It evokes NullPointerException and these two values are not properly set. Cannot track in debug mode._
+_Problem: It evokes NullPointerException and these two values are not properly set. They are both null. I cannot track in debug mode_
 
+_Problem: if it doesn't cover the branch, I don't know where it alters the variable values so as to diminish the branch distance._
+
+Screenshot: RandomLengthFactory Line 220
+
+<img width="1000" alt="Screenshot 2023-01-18 at 9 45 54 PM" src="https://user-images.githubusercontent.com/60120921/213187631-cb259283-d55b-4150-842e-626a6e49f009.png">
+
+**[STUCK HERE]**
 
 **5. Generate code Template [expected]**
 
 Based on these two values, legitimizedChromosome in class Ran__domLengthFactory generates the testcase.
 
-**6. Get branch distance and update coverage**
+_Problem: need to look into this to see code regarding node-to-stmt relationship._
 
-I've seen this somewhere... Let me find it...
-_Problem: if it doesn't cover the branch, I don't know where it alters the variable values so as to diminish the branch distance._
+**6. Get branch distance and update coverage [expected]**
+
+Screenshot from RandomLengthFactory.
+
+<img width="695" alt="Screenshot 2023-01-18 at 9 47 03 PM" src="https://user-images.githubusercontent.com/60120921/213188284-ba0d18d1-b542-40e0-9374-4a1508c48713.png">
+
+
+
+_Problem: if it doesn't cover the branch, where/how does it evolve the values to gain a less branch distance?_
+
 
 
 
