@@ -10,12 +10,17 @@ Note that var s is of user-defined type Sample.
 <img width="363" alt="Screenshot 2023-01-18 at 8 23 33 PM" src="https://user-images.githubusercontent.com/60120921/213170548-1fde1377-1e54-4924-a24e-49086f9c19ee.png">
 
 
-**2. Set a breakpoint in ConstructionPathSynthesizer.java to see the value of the root node 
+**2. Find the root node
+
+Set a breakpoint in ConstructionPathSynthesizer.java to see the value of the root node 
 
 THIS of type DepVariable
 <img width="1440" alt="Screenshot 2023-01-18 at 8 08 00 PM" src="https://user-images.githubusercontent.com/60120921/213167937-804d3c15-2394-4fd8-b792-0742ade7e874.png">
 
-**3. All relevant nodes in graph paths**
+
+**3. Analyze the graph paths
+
+All relevant nodes in graph paths
 
 There are three nodes, startData, elementCount, THIS
 
@@ -23,6 +28,8 @@ There is no field variable called elementCount, but since it is of type Java.uti
 
 <img width="363" alt="Screenshot 2023-01-18 at 8 23 33 PM" src="https://user-images.githubusercontent.com/60120921/213171146-8366602a-30b8-4dd0-9595-dac4a86d5342.png">
 
-I tried to see the visualization by adding which doesn't work as expected.
+I tried to see the visualization by adding this statement which doesn't work.
 
 `GraphVisualizer.visualizeComputationGraph(partialGraph, 1000, "visual35");`
+
+**4. Code Template
