@@ -1,5 +1,13 @@
 ## STEPS
 
+**0. Result running from SF100OverallTest in shell **
+
+Target-Project: 35_corina
+
+Target-Class: corina.manip.Truncate
+
+Target-Method: uncrop()V
+
 **1. Identify the target branch**
 
 The target branch is highlighted
