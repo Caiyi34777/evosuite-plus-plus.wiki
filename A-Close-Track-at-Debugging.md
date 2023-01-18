@@ -1,6 +1,6 @@
 ## STEPS
 
-**0. Result running from SF100OverallTest in shell **
+**0. Result running from SF100OverallTest in shell**
 
 Target-Project: 35_corina
 
