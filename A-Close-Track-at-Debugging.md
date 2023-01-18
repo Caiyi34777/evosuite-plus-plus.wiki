@@ -26,7 +26,7 @@ There is no field variable called elementCount, but since it is of type Java.uti
 
 <img width="1440" alt="Screenshot 2023-01-18 at 8 26 35 PM" src="https://user-images.githubusercontent.com/60120921/213184151-5f00233d-4185-4348-9bb8-cca6f8fb92ac.png">
 
-_I tried to see the visualization by adding this statement which doesn't work._
+_Problem: Is there a way to visualize? I tried to see the visualization by adding this statement which doesn't work._
 
 `GraphVisualizer.visualizeComputationGraph(partialGraph, 1000, "visual35");`
 
@@ -36,11 +36,10 @@ Method ConstructPartialComputationGraph in class ConstructionPathSynthesizer is 
 
 Set a breakpoint here.
 
-It sets values of graph2CodeMap and partialGraph. 
+It ought to set values of graph2CodeMap and partialGraph. 
 
-_Problem: It evokes NullPointerException and these two values are not properly set. They are both null. I cannot track in debug mode_
+_Problem: It evokes NullPointerException and these two values are not properly set. They are both null. I cannot further track in debug mode_
 
-_Problem: if it doesn't cover the branch, I don't know where it alters the variable values so as to diminish the branch distance._
 
 Screenshot: RandomLengthFactory Line 220
 
@@ -50,7 +49,7 @@ Screenshot: RandomLengthFactory Line 220
 
 **5. Generate code Template [expected]**
 
-Based on these two values, legitimizedChromosome in class Ran__domLengthFactory generates the testcase.
+Based on these two values, legitimizedChromosome in class RandomLengthFactory generates the testcase.
 
 _Problem: need to look into this to see code regarding node-to-stmt relationship._
 
@@ -62,7 +61,7 @@ Screenshot from RandomLengthFactory.
 
 
 
-_Problem: if it doesn't cover the branch, where/how does it evolve the values to gain a less branch distance?_
+_Problem: if it doesn't cover the branch, where/how does it alter the values to gain a less branch distance?_
 
 
 
