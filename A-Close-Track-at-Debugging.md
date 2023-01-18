@@ -32,7 +32,14 @@ I tried to see the visualization by adding this statement which doesn't work.
 
 `GraphVisualizer.visualizeComputationGraph(partialGraph, 1000, "visual35");`
 
-**4. Generated code Template**
 
-See RandomLengthFactory.java
+**4. Construct Partial Graph**
+Method ConstructPartialComputationGraph in class ConstructionPathSynthesizer is used in getRandomTestcase in class RandomLengthFactory, Line 164.
+
+Set a breakpoint here.
+
+
+**5. Generated code Template**
+
+
 
