@@ -32,5 +32,7 @@ I tried to see the visualization by adding this statement which doesn't work.
 
 `GraphVisualizer.visualizeComputationGraph(partialGraph, 1000, "visual35");`
 
-**4. Code Template**
+**4. Generated code Template**
+
+See RandomLengthFactory.java
 
