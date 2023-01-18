@@ -2,15 +2,19 @@ STEPS
 1. Decompile target class/method with Eclipse
 The target branch is highlighted
 <img width="547" alt="Screenshot 2023-01-18 at 8 06 04 PM" src="https://user-images.githubusercontent.com/60120921/213167588-6644852d-1688-4d86-b726-01bfc8445ea4.png">
+
 Note that var s is of user-defined type Sample.
 <img width="548" alt="Screenshot 2023-01-18 at 8 23 19 PM" src="https://user-images.githubusercontent.com/60120921/213170542-c480e5d7-0249-4ed6-88b3-2274e723afbc.png">
 <img width="363" alt="Screenshot 2023-01-18 at 8 23 33 PM" src="https://user-images.githubusercontent.com/60120921/213170548-1fde1377-1e54-4924-a24e-49086f9c19ee.png">
 
 
 2. Set a breakpoint in ConstructionPathSynthesizer.java to see the value of the root node 
+
 THIS of type DepVariable
 <img width="1440" alt="Screenshot 2023-01-18 at 8 08 00 PM" src="https://user-images.githubusercontent.com/60120921/213167937-804d3c15-2394-4fd8-b792-0742ade7e874.png">
 
 3. All relevant nodes in graph paths
-There are three nodes, startData, elementCount, THIS
+
+> There are three nodes, startData, elementCount, THIS
+
 There is no field variable called elementCount, but since it is of type Java.util.Stack, it probably represents a list, either 'count' or 'incre'.
