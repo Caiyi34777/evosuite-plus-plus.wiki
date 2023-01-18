@@ -24,7 +24,7 @@ All relevant nodes in graph paths - there are three nodes, startData, elementCou
 
 There is no field variable called elementCount, but since it is of type Java.util.Stack, it probably represents a list, either field var 'count' or 'incre' of Sample s.
 
-<img width="363" alt="Screenshot 2023-01-18 at 8 23 33 PM" src="https://user-images.githubusercontent.com/60120921/213171146-8366602a-30b8-4dd0-9595-dac4a86d5342.png">
+<img width="1440" alt="Screenshot 2023-01-18 at 8 26 35 PM" src="https://user-images.githubusercontent.com/60120921/213184151-5f00233d-4185-4348-9bb8-cca6f8fb92ac.png">
 
 I tried to see the visualization by adding this statement which doesn't work.
 
