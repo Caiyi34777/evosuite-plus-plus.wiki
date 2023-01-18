@@ -1,4 +1,5 @@
-STEPS
+# STEPS
+
 **1. Decompile target class/method with Eclipse**
 
 The target branch is highlighted
@@ -9,7 +10,7 @@ Note that var s is of user-defined type Sample.
 <img width="363" alt="Screenshot 2023-01-18 at 8 23 33 PM" src="https://user-images.githubusercontent.com/60120921/213170548-1fde1377-1e54-4924-a24e-49086f9c19ee.png">
 
 
-**2. Set a breakpoint in ConstructionPathSynthesizer.java to see the value of the root node **
+**2. Set a breakpoint in ConstructionPathSynthesizer.java to see the value of the root node 
 
 THIS of type DepVariable
 <img width="1440" alt="Screenshot 2023-01-18 at 8 08 00 PM" src="https://user-images.githubusercontent.com/60120921/213167937-804d3c15-2394-4fd8-b792-0742ade7e874.png">
