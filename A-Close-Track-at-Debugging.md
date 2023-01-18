@@ -32,12 +32,23 @@ I tried to see the visualization by adding this statement which doesn't work.
 
 
 **4. Construct Partial Graph**
-Method ConstructPartialComputationGraph in class ConstructionPathSynthesizer is used in getRandomTestcase in class RandomLengthFactory, Line 164.
+Method ConstructPartialComputationGraph in class ConstructionPathSynthesizer is used in method getRandomTestcase in class RandomLengthFactory, Line 164.
 
 Set a breakpoint here.
 
+It sets values of graph2CodeMap and partialGraph. 
 
-**5. Generate code Template**
+_Problem: It evokes NullPointerException and these two values are not properly set. Cannot track in debug mode._
+
+
+**5. Generate code Template [expected]**
+
+Based on these two values, legitimizedChromosome in class Ran__domLengthFactory generates the testcase.
+
+**6. Get branch distance and update coverage**
+
+I've seen this somewhere... Let me find it...
+_Problem: if it doesn't cover the branch, I don't know where it alters the variable values so as to diminish the branch distance._
 
 
 
