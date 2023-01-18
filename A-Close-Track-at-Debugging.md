@@ -1,6 +1,6 @@
 ## STEPS
 
-**1. Decompile target class/method with Eclipse**
+**1. Identify the target branch**
 
 The target branch is highlighted
 <img width="547" alt="Screenshot 2023-01-18 at 8 06 04 PM" src="https://user-images.githubusercontent.com/60120921/213167588-6644852d-1688-4d86-b726-01bfc8445ea4.png">
@@ -37,7 +37,7 @@ Method ConstructPartialComputationGraph in class ConstructionPathSynthesizer is 
 Set a breakpoint here.
 
 
-**5. Generated code Template**
+**5. Generate code Template**
 
 
 
