@@ -1,4 +1,4 @@
-# STEPS
+## STEPS
 
 **1. Decompile target class/method with Eclipse**
 
