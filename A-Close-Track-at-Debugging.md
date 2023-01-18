@@ -15,8 +15,8 @@ THIS of type DepVariable
 
 3. All relevant nodes in graph paths
 
-
-***
 There are three nodes, startData, elementCount, THIS
 
 There is no field variable called elementCount, but since it is of type Java.util.Stack, it probably represents a list, either 'count' or 'incre'.
+
+<img width="363" alt="Screenshot 2023-01-18 at 8 23 33 PM" src="https://user-images.githubusercontent.com/60120921/213171146-8366602a-30b8-4dd0-9595-dac4a86d5342.png">
