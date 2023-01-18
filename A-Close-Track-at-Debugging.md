@@ -26,7 +26,7 @@ There is no field variable called elementCount, but since it is of type Java.uti
 
 <img width="1440" alt="Screenshot 2023-01-18 at 8 26 35 PM" src="https://user-images.githubusercontent.com/60120921/213184151-5f00233d-4185-4348-9bb8-cca6f8fb92ac.png">
 
-I tried to see the visualization by adding this statement which doesn't work.
+_I tried to see the visualization by adding this statement which doesn't work._
 
 `GraphVisualizer.visualizeComputationGraph(partialGraph, 1000, "visual35");`
 
